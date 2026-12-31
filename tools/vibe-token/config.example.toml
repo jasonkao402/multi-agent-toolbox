@@ -1,0 +1,31 @@
+# Optional user configuration for vibe-token.
+# Copy to ~/.config/vibe-token/config.toml (or point VIBE_TOKEN_CONFIG to it).
+# Environment variables override values set here.
+
+# Local timezone for daily/weekly report grouping.
+# Accepts an IANA timezone name (e.g. "UTC", "Asia/Taipei") or UTC offset (e.g. "+08:00").
+# Leave commented out to use the system local timezone.
+# tz = "UTC"
+
+# Optional Windows user home directory mounted inside WSL2.
+# Leave unset to skip Windows host scanning cleanly.
+# win_home = "/mnt/c/Users/<windows-user>"
+
+# Optional DeepSeek Harness (dsh) home directory (default: $DSH_HOME or ~/.dsh).
+# dsh_home = "~/.dsh"
+
+# Storage paths (defaults shown below).
+# data_dir = "~/.local/share/agent-usage"
+# claude_dst = "~/.claude/projects"
+# agy_dst = "~/.local/share/agent-usage/brain"
+# codex_dst = "~/.local/share/agent-usage/codex"
+# dsh_dst = "~/.local/share/agent-usage/dsh"
+# lock_file = "~/.local/share/agent-usage/.sync-agent-usage.lock"
+# provenance_file = "~/.local/share/agent-usage/imported_sources.json"
+# source_map_file = "~/.local/share/agent-usage/source_map.json"
+
+[docker]
+# claude_volume = "claude-code-config"
+# agy_volume = "antigravity-config"
+# codex_volume = "codex-config"
+# dsh_volume = "dsh-config"

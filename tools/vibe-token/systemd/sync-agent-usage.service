@@ -1,0 +1,6 @@
+[Unit]
+Description=Sync sanitized AI agent usage metrics into local storage
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/vibe-token sync
